@@ -1,0 +1,9 @@
+section.portifolio > h1 {
+    font-size: 23px;
+    color: #838383;
+}
+
+section.portifolio > a {
+    color: #9f9f9f;
+    text-decoration: underline;
+}

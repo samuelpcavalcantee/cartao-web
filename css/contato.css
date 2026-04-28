@@ -1,0 +1,33 @@
+section.contato ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+section.contato li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+section.contato img {
+    width: 20px;
+    height: 20px;
+}
+
+section.contato span {
+    flex: 1;
+    word-break: break-word;
+}
+
+section.contato_enviar {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+textarea {
+    resize: none;
+    width: 100%;
+}

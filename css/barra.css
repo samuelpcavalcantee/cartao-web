@@ -1,0 +1,35 @@
+header {
+    height: 73px;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    background-color: #000000c7;
+    width: 100%;
+    max-width: 500px;
+    padding: 4px;
+    border-radius: 24px;
+    margin: 10px 0px;
+    position: fixed;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header a {
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 15px;
+}
+
+header a:hover{
+    background-color: #0000004a;
+}
+
+@media (max-width: 523px) {
+    nav {
+         border-radius: 0px; 
+         margin: 0px; 
+    }
+}
+

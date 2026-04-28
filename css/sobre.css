@@ -1,0 +1,17 @@
+section.sobre_mim_info {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre_mim_info > img {
+    height: 200px;
+    border-radius: 100px;
+}
+
+@media (max-width: 550px) {
+    section.sobre_mim_info {
+        flex-wrap: wrap; 
+    }
+}
